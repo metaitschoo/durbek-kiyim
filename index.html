@@ -1,0 +1,779 @@
+<!DOCTYPE html>
+<html lang="uz" data-theme="light">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="ANDIJON MEDICAL CENTER - Zamonaviy ko'p tarmoqli tibbiyot markazi. Yuqori malakali shifokorlar va ilg'or diagnostika.">
+    <title>ANDIJON MEDICAL CENTER — Zamonaviy Tibbiyot Markazi</title>
+    <!-- Google Fonts: Plus Jakarta Sans & Inter -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
+    <!-- Lucide Icons CDN (Lightweight SVG icons) -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- DEMO REJIM HAQIDA YUQORI OGOHLANTIRISH -->
+    <div class="demo-banner" id="demoBanner">
+        <div class="container demo-banner-inner">
+            <span><i data-lucide="info" class="icon-xs"></i> <strong>Eslatma (Demo rejim):</strong> Ushbu saytdagi barcha raqamlar, shifokorlar, manzillar va arizalar namuna (demo) maqsadida yaratilgan.</span>
+            <button type="button" class="demo-close" id="closeDemoBanner" aria-label="Xabarni yopish">&times;</button>
+        </div>
+    </div>
+
+    <!-- 1. HEADER -->
+    <header class="header" id="header">
+        <div class="container header-container">
+            <a href="#bosh-sahifa" class="logo" aria-label="ANDIJON MEDICAL CENTER Bosh sahifa">
+                <div class="logo-icon">
+                    <svg viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <rect width="36" height="36" rx="10" fill="url(#logoGrad)"/>
+                        <path d="M18 9V27M9 18H27" stroke="white" stroke-width="3.5" stroke-linecap="round"/>
+                        <circle cx="25.5" cy="10.5" r="3" fill="#10B981"/>
+                        <defs>
+                            <linearGradient id="logoGrad" x1="0" y1="0" x2="36" y2="36" gradientUnits="userSpaceOnUse">
+                                <stop stop-color="#0284C7"/>
+                                <stop offset="1" stop-color="#0369A1"/>
+                            </linearGradient>
+                        </defs>
+                    </svg>
+                </div>
+                <div class="logo-text">
+                    <span class="logo-title">ANDIJON</span>
+                    <span class="logo-subtitle">MEDICAL CENTER</span>
+                </div>
+            </a>
+
+            <nav class="nav" id="navMenu" aria-label="Asosiy navigatsiya">
+                <ul class="nav-list">
+                    <li><a href="#bosh-sahifa" class="nav-link active">Bosh sahifa</a></li>
+                    <li><a href="#biz-haqimizda" class="nav-link">Biz haqimizda</a></li>
+                    <li><a href="#xizmatlar" class="nav-link">Xizmatlar</a></li>
+                    <li><a href="#shifokorlar" class="nav-link">Shifokorlar</a></li>
+                    <li><a href="#yangiliklar" class="nav-link">Yangiliklar</a></li>
+                    <li><a href="#aloqa" class="nav-link">Bog‘lanish</a></li>
+                </ul>
+                <div class="nav-mobile-actions">
+                    <button type="button" class="btn btn-primary btn-block open-booking-btn">
+                        <i data-lucide="calendar-plus"></i> Qabulga yozilish
+                    </button>
+                </div>
+            </nav>
+
+            <div class="header-actions">
+                <button type="button" class="theme-toggle" id="themeToggle" aria-label="Tungi va kunduzgi rejimni almashtirish" title="Rejimni o'zgartirish">
+                    <i data-lucide="moon" class="icon-moon"></i>
+                    <i data-lucide="sun" class="icon-sun"></i>
+                </button>
+                <button type="button" class="btn btn-primary header-cta open-booking-btn">
+                    <i data-lucide="calendar-check"></i>
+                    <span>Qabulga yozilish</span>
+                </button>
+                <button type="button" class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Menyuni ochish" aria-expanded="false">
+                    <i data-lucide="menu" class="menu-open-icon"></i>
+                    <i data-lucide="x" class="menu-close-icon"></i>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <!-- 2. HERO SECTION -->
+        <section class="hero" id="bosh-sahifa">
+            <div class="container hero-grid">
+                <div class="hero-content reveal">
+                    <div class="badge badge-trust">
+                        <span class="pulse-dot"></span>
+                        <span>Andijondagi zamonaviy ko‘p tarmoqli klinika (Demo)</span>
+                    </div>
+                    <h1 class="hero-title">Sog‘ligingiz — <span class="text-gradient">bizning ustuvor vazifamiz!</span></h1>
+                    <p class="hero-description">
+                        ANDIJON MEDICAL CENTER — xalqaro standartlarga asoslangan aniq diagnostika, tajribali mutaxassislar va har bir bemorga individual yondashuvni birlashtirgan zamonaviy tibbiyot maskani.
+                    </p>
+                    <div class="hero-buttons">
+                        <button type="button" class="btn btn-primary btn-lg open-booking-btn">
+                            <i data-lucide="calendar-plus"></i> Qabulga yozilish
+                        </button>
+                        <a href="#xizmatlar" class="btn btn-outline btn-lg">
+                            <i data-lucide="stethoscope"></i> Xizmatlarimiz
+                        </a>
+                    </div>
+                    <div class="hero-features">
+                        <div class="hero-feature-item">
+                            <div class="feature-icon-box"><i data-lucide="shield-check"></i></div>
+                            <div>
+                                <strong>Aniq diagnostika</strong>
+                                <span>Yevropa va Yaponiya uskunalari</span>
+                            </div>
+                        </div>
+                        <div class="hero-feature-item">
+                            <div class="feature-icon-box green"><i data-lucide="clock"></i></div>
+                            <div>
+                                <strong>Navbatsiz qabul</strong>
+                                <span>Onlayn bron qilish tizimi</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="hero-visual reveal">
+                    <div class="hero-image-wrapper">
+                        <img 
+                            src="https://images.unsplash.com/photo-1519494026892-80bbd2d6fd0d?auto=format&fit=crop&w=1200&q=80" 
+                            alt="ANDIJON MEDICAL CENTER zamonaviy kasalxona binosi va ichki ko'rinishi" 
+                            class="hero-img"
+                            onerror="this.onerror=null;this.src='https://placehold.co/800x600/0284C7/FFFFFF?text=ANDIJON+MEDICAL+CENTER';"
+                        >
+                        <div class="floating-card card-top">
+                            <div class="fc-icon green"><i data-lucide="heart-pulse"></i></div>
+                            <div>
+                                <span class="fc-label">Yuqori aniqlik</span>
+                                <strong class="fc-value">99.8% Diagnostika</strong>
+                            </div>
+                        </div>
+                        <div class="floating-card card-bottom">
+                            <div class="fc-avatars">
+                                <img src="https://images.unsplash.com/photo-1612349317150-e413f6a5b16d?auto=format&fit=crop&w=150&q=80" alt="Shifokor 1" onerror="this.style.display='none'">
+                                <img src="https://images.unsplash.com/photo-1594824476967-48c8b964273f?auto=format&fit=crop&w=150&q=80" alt="Shifokor 2" onerror="this.style.display='none'">
+                                <img src="https://images.unsplash.com/photo-1622253692010-333f2da6031d?auto=format&fit=crop&w=150&q=80" alt="Shifokor 3" onerror="this.style.display='none'">
+                            </div>
+                            <div>
+                                <strong class="fc-value">30+ Mutaxassislar</strong>
+                                <span class="fc-label">Namuna ko‘rsatkich (Demo)</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 7. STATISTIKA -->
+        <section class="stats-section" aria-label="Klinika ko'rsatkichlari">
+            <div class="container">
+                <div class="stats-grid reveal">
+                    <div class="stat-card">
+                        <div class="stat-icon"><i data-lucide="award"></i></div>
+                        <div class="stat-number"><span class="counter" data-target="15">0</span>+</div>
+                        <div class="stat-label">Yillik tajriba</div>
+                        <span class="demo-tag">Namuna (Demo)</span>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-icon green"><i data-lucide="user-check"></i></div>
+                        <div class="stat-number"><span class="counter" data-target="30">0</span>+</div>
+                        <div class="stat-label">Malakali mutaxassis</div>
+                        <span class="demo-tag">Namuna (Demo)</span>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-icon"><i data-lucide="users"></i></div>
+                        <div class="stat-number"><span class="counter" data-target="10000">0</span>+</div>
+                        <div class="stat-label">Mamnun bemorlar</div>
+                        <span class="demo-tag">Namuna (Demo)</span>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-icon green"><i data-lucide="activity"></i></div>
+                        <div class="stat-number"><span class="counter" data-target="15">0</span>+</div>
+                        <div class="stat-label">Tibbiy xizmat yo‘nalishlari</div>
+                        <span class="demo-tag">Namuna (Demo)</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 3. BIZ HAQIMIZDA -->
+        <section class="section about-section" id="biz-haqimizda">
+            <div class="container about-grid">
+                <div class="about-images reveal">
+                    <div class="about-img-main">
+                        <img 
+                            src="https://images.unsplash.com/photo-1586773860418-d37222d8fce3?auto=format&fit=crop&w=900&q=80" 
+                            alt="Zamonaviy tibbiy uskunalar va diagnostika xonasi"
+                            onerror="this.onerror=null;this.src='https://placehold.co/700x500/0284C7/FFFFFF?text=Tibbiy+Markaz';"
+                        >
+                    </div>
+                    <div class="about-img-secondary">
+                        <img 
+                            src="https://images.unsplash.com/photo-1579684385127-1ef15d508118?auto=format&fit=crop&w=600&q=80" 
+                            alt="Laboratoriya va shifokorlar faoliyati"
+                            onerror="this.onerror=null;this.src='https://placehold.co/500x350/10B981/FFFFFF?text=Laboratoriya';"
+                        >
+                    </div>
+                </div>
+
+                <div class="about-content reveal">
+                    <span class="section-subtitle">Biz haqimizda</span>
+                    <h2 class="section-title">Zamonaviy tibbiyot va insonparvarlik uyg‘unligi</h2>
+                    <p class="section-text">
+                        <strong>ANDIJON MEDICAL CENTER</strong> bemorlar salomatligini tiklash va kasalliklarning oldini olishda eng ilg‘or jahon tajribasini qo‘llaydi. Klinikamizda barcha diagnostika va davolash jarayonlari xalqaro protokollar asosida olib boriladi.
+                    </p>
+
+                    <div class="about-pillars">
+                        <div class="pillar-item">
+                            <div class="pillar-icon"><i data-lucide="cpu"></i></div>
+                            <div>
+                                <h3>Zamonaviy tibbiy texnologiyalar</h3>
+                                <p>So‘nggi avlod UZI, raqamli rentgen, EKG va avtomatlashtirilgan laboratoriya tizimlari.</p>
+                            </div>
+                        </div>
+                        <div class="pillar-item">
+                            <div class="pillar-icon green"><i data-lucide="graduation-cap"></i></div>
+                            <div>
+                                <h3>Tajribali mutaxassislar</h3>
+                                <p>Oliy toifali shifokorlar va xalqaro malaka oshirish kurslarini tamomlagan ekspertlar jamoasi.</p>
+                            </div>
+                        </div>
+                        <div class="pillar-item">
+                            <div class="pillar-icon"><i data-lucide="sparkles"></i></div>
+                            <div>
+                                <h3>Bemorlar uchun qulay sharoitlar</h3>
+                                <p>Shinam kutish zallari, steril xonalar, elektron navbat va mehribon tibbiyot xodimlari.</p>
+                            </div>
+                        </div>
+                        <div class="pillar-item">
+                            <div class="pillar-icon green"><i data-lucide="heart-handshake"></i></div>
+                            <div>
+                                <h3>Ishonchli va sifatli tibbiy xizmat</h3>
+                                <p>Har bir bemor uchun shaffof davolash rejasi va doimiy tibbiy nazorat kafolati.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="about-cta">
+                        <button type="button" class="btn btn-primary open-booking-btn">
+                            <i data-lucide="calendar"></i> Konsultatsiyaga yozilish
+                        </button>
+                        <a href="#shifokorlar" class="btn btn-ghost">
+                            Shifokorlar bilan tanishish <i data-lucide="arrow-right"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 4. TIBBIY XIZMATLAR -->
+        <section class="section services-section bg-soft" id="xizmatlar">
+            <div class="container">
+                <div class="section-header text-center reveal">
+                    <span class="section-subtitle">Tibbiy yo‘nalishlar</span>
+                    <h2 class="section-title">Keng qamrovli tibbiy xizmatlarimiz</h2>
+                    <p class="section-desc">Aniq tashxis qo‘yishdan tortib to‘liq sog‘ayishgacha bo‘lgan barcha bosqichlarda professional yordam ko‘rsatamiz.</p>
+                </div>
+
+                <!-- Qidiruv va Filterlash paneli -->
+                <div class="filter-bar reveal">
+                    <div class="search-box">
+                        <i data-lucide="search"></i>
+                        <input type="text" id="serviceSearchInput" placeholder="Xizmat nomini qidiring (masalan: Kardiologiya, UZI)..." aria-label="Xizmatlarni qidirish">
+                        <button type="button" id="clearServiceSearch" class="clear-input-btn" aria-label="Qidiruvni tozalash" hidden>&times;</button>
+                    </div>
+                    <div class="filter-pills" id="serviceCategoryFilters" role="tablist" aria-label="Xizmat toifalari">
+                        <button type="button" class="filter-pill active" data-category="all">Barchasi (10)</button>
+                        <button type="button" class="filter-pill" data-category="diagnostika">Diagnostika</button>
+                        <button type="button" class="filter-pill" data-category="terapiya">Terapiya va Ichki kasalliklar</button>
+                        <button type="button" class="filter-pill" data-category="jarrohlik">Jarrohlik va Maxsus</button>
+                    </div>
+                </div>
+
+                <!-- Xizmatlar ro'yxati (JS orqali boshqariladi va filtrlanadi, lekin SEO va tezkor yuklanish uchun HTMLda ham tayyor) -->
+                <div class="services-grid" id="servicesGrid">
+                    <!-- Kartochkalar JS orqali dinamik va to'liq render qilinadi -->
+                </div>
+                <div class="empty-state" id="servicesEmptyState" hidden>
+                    <i data-lucide="search-x"></i>
+                    <h3>So‘rovingiz bo‘yicha xizmat topilmadi</h3>
+                    <p>Boshqa kalit so‘z kiritib ko‘ring yoki barcha xizmatlar ro‘yxatiga qayting.</p>
+                    <button type="button" class="btn btn-outline" id="resetServiceFiltersBtn">Barcha xizmatlarni ko‘rsatish</button>
+                </div>
+            </div>
+        </section>
+
+        <!-- 5. SHIFOKORLAR -->
+        <section class="section doctors-section" id="shifokorlar">
+            <div class="container">
+                <div class="section-header-flex reveal">
+                    <div>
+                        <span class="section-subtitle">Bizning jamoa</span>
+                        <h2 class="section-title">Tajribali shifokorlarimiz</h2>
+                        <p class="section-desc">Klinikamizda o‘z ishining ustasi bo‘lgan shifokorlar faoliyat yuritadi. <span class="inline-demo-note">(Shifokorlar profili namuna sifatida keltirilgan)</span></p>
+                    </div>
+                    <div class="doctor-search-wrapper">
+                        <div class="search-box">
+                            <i data-lucide="search"></i>
+                            <input type="text" id="doctorSearchInput" placeholder="Shifokor ismi yoki mutaxassisligi..." aria-label="Shifokorlarni qidirish">
+                        </div>
+                        <select id="doctorSpecialtySelect" class="form-select" aria-label="Mutaxassislik bo'yicha saralash">
+                            <option value="all">Barcha mutaxassisliklar</option>
+                            <option value="Kardiologiya">Kardiolog</option>
+                            <option value="Nevrologiya">Nevropatolog</option>
+                            <option value="Pediatriya">Pediatr</option>
+                            <option value="Jarrohlik">Jarroh</option>
+                            <option value="Ginekologiya">Ginekolog</option>
+                            <option value="Stomatologiya">Stomatolog</option>
+                            <option value="Oftalmologiya">Oftalmolog</option>
+                            <option value="UZI diagnostikasi">UZI mutaxassisi</option>
+                        </select>
+                    </div>
+                </div>
+
+                <div class="doctors-grid" id="doctorsGrid">
+                    <!-- Shifokorlar kartochkalari JS orqali render qilinadi -->
+                </div>
+                <div class="empty-state" id="doctorsEmptyState" hidden>
+                    <i data-lucide="user-x"></i>
+                    <h3>Shifokor topilmadi</h3>
+                    <p>Qidiruv parametrlarini o‘zgartirib qayta urinib ko‘ring.</p>
+                    <button type="button" class="btn btn-outline" id="resetDoctorFiltersBtn">Barcha shifokorlarni ko‘rsatish</button>
+                </div>
+            </div>
+        </section>
+
+        <!-- 6. QABULGA YOZILISH -->
+        <section class="section booking-section bg-soft" id="qabulga-yozilish">
+            <div class="container booking-grid">
+                <div class="booking-info reveal">
+                    <span class="section-subtitle">Onlayn navbat</span>
+                    <h2 class="section-title">Shifokor qabuliga oldindan yoziling</h2>
+                    <p class="section-text">
+                        Vaqtingizni tejang! Quyidagi shaklni to‘ldiring va o‘zingizga qulay sana hamda vaqtni tanlang. Operatorlarimiz siz bilan bog‘lanib, qabulni tasdiqlaydilar.
+                    </p>
+
+                    <div class="demo-notice-box">
+                        <div class="demo-notice-icon"><i data-lucide="alert-circle"></i></div>
+                        <div>
+                            <h4>Muhim eslatma (Demo tizim)</h4>
+                            <p>Ushbu veb-sayt namuna (frontend demo) rejimida ishlamoqda. Kiritilgan ma’lumotlar haqiqiy kasalxona serveriga yuborilmaydi, balki brauzeringiz xotirasida (LocalStorage) saqlanadi.</p>
+                        </div>
+                    </div>
+
+                    <!-- Saqlangan demo arizalar ro'yxati -->
+                    <div class="saved-appointments-box" id="savedAppointmentsBox">
+                        <div class="saved-header">
+                            <h4><i data-lucide="history"></i> Sizning demo arizalaringiz (<span id="savedCount">0</span>)</h4>
+                            <button type="button" class="btn-text-danger" id="clearAppointmentsBtn" hidden>Tozalash</button>
+                        </div>
+                        <div class="saved-list" id="savedAppointmentsList">
+                            <p class="empty-saved-text">Hozircha saqlangan demo arizalar mavjud emas.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="booking-form-card reveal">
+                    <form id="appointmentForm" novalidate>
+                        <div class="form-header">
+                            <h3>Qabulga yozilish formasi</h3>
+                            <span class="badge badge-demo">Demo forma</span>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="patientName">Bemorning ism-familiyasi <span class="required">*</span></label>
+                            <div class="input-with-icon">
+                                <i data-lucide="user"></i>
+                                <input type="text" id="patientName" name="patientName" placeholder="Masalan: Karimov Azizbek" required>
+                            </div>
+                            <span class="error-msg" id="patientNameError"></span>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="patientPhone">Telefon raqami <span class="required">*</span></label>
+                            <div class="input-with-icon">
+                                <i data-lucide="phone"></i>
+                                <input type="tel" id="patientPhone" name="patientPhone" placeholder="+998 (90) 123-45-67" maxlength="19" required>
+                            </div>
+                            <span class="error-msg" id="patientPhoneError"></span>
+                        </div>
+
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="specialtySelect">Mutaxassislikni tanlang <span class="required">*</span></label>
+                                <select id="specialtySelect" name="specialty" required>
+                                    <option value="">Yo‘nalishni tanlang...</option>
+                                    <option value="Kardiologiya">Kardiologiya</option>
+                                    <option value="Nevrologiya">Nevrologiya</option>
+                                    <option value="Pediatriya">Pediatriya</option>
+                                    <option value="Stomatologiya">Stomatologiya</option>
+                                    <option value="Jarrohlik">Jarrohlik</option>
+                                    <option value="Oftalmologiya">Oftalmologiya</option>
+                                    <option value="Ginekologiya">Ginekologiya</option>
+                                    <option value="Laboratoriya">Laboratoriya</option>
+                                    <option value="UZI diagnostikasi">UZI diagnostikasi</option>
+                                    <option value="Terapiya">Terapiya</option>
+                                </select>
+                                <span class="error-msg" id="specialtySelectError"></span>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="doctorSelect">Shifokorni tanlang <span class="required">*</span></label>
+                                <select id="doctorSelect" name="doctor" required>
+                                    <option value="">Avval yo‘nalishni tanlang yoki umumiy...</option>
+                                </select>
+                                <span class="error-msg" id="doctorSelectError"></span>
+                            </div>
+                        </div>
+
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="appointmentDate">Qabul sanasi <span class="required">*</span></label>
+                                <input type="date" id="appointmentDate" name="date" required>
+                                <span class="error-msg" id="appointmentDateError"></span>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="appointmentTime">Qabul vaqti <span class="required">*</span></label>
+                                <select id="appointmentTime" name="time" required>
+                                    <option value="">Vaqtni tanlang...</option>
+                                    <option value="09:00">09:00 — Ertalabki qabul</option>
+                                    <option value="10:30">10:30 — Ertalabki qabul</option>
+                                    <option value="12:00">12:00 — Tushlik oldi</option>
+                                    <option value="14:00">14:00 — Kunduzgi qabul</option>
+                                    <option value="15:30">15:30 — Kunduzgi qabul</option>
+                                    <option value="17:00">17:00 — Kechki qabul</option>
+                                </select>
+                                <span class="error-msg" id="appointmentTimeError"></span>
+                            </div>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="patientNotes">Qo‘shimcha izoh (ixtiyoriy)</label>
+                            <textarea id="patientNotes" name="notes" rows="3" placeholder="Shikoyatlaringiz yoki qo‘shimcha savollaringizni yozishingiz mumkin..."></textarea>
+                        </div>
+
+                        <button type="submit" class="btn btn-primary btn-lg btn-block">
+                            <i data-lucide="send"></i> Yuborish (Demo)
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </section>
+
+        <!-- 8. MIJOZLAR FIKRI (SLIDER) -->
+        <section class="section testimonials-section" id="fikrlar">
+            <div class="container">
+                <div class="section-header-flex reveal">
+                    <div>
+                        <span class="section-subtitle">Bemorlar e’tirofi</span>
+                        <h2 class="section-title">Mijozlarimiz fikrlari</h2>
+                        <p class="section-desc">Bemorlarimizning klinikamiz haqidagi samimiy fikrlari. <span class="inline-demo-note">(Namuna fikrlar)</span></p>
+                    </div>
+                    <div class="slider-controls">
+                        <button type="button" class="slider-btn" id="prevTestimonialBtn" aria-label="Oldingi fikr">
+                            <i data-lucide="chevron-left"></i>
+                        </button>
+                        <button type="button" class="slider-btn" id="nextTestimonialBtn" aria-label="Keyingi fikr">
+                            <i data-lucide="chevron-right"></i>
+                        </button>
+                    </div>
+                </div>
+
+                <div class="testimonial-slider-wrapper reveal">
+                    <div class="testimonial-track" id="testimonialTrack">
+                        <!-- JS orqali render qilinadi -->
+                    </div>
+                    <div class="slider-dots" id="testimonialDots"></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 9. YANGILIKLAR (SLIDER VA KARTOCHKALAR) -->
+        <section class="section news-section bg-soft" id="yangiliklar">
+            <div class="container">
+                <div class="section-header-flex reveal">
+                    <div>
+                        <span class="section-subtitle">Tibbiy blog va yangiliklar</span>
+                        <h2 class="section-title">So‘nggi yangiliklar va maslahatlar</h2>
+                        <p class="section-desc">Salomatlikni asrash bo‘yicha shifokorlar tavsiyalari va klinika yangiliklari.</p>
+                    </div>
+                    <div class="slider-controls">
+                        <button type="button" class="slider-btn" id="prevNewsBtn" aria-label="Oldingi yangilik">
+                            <i data-lucide="chevron-left"></i>
+                        </button>
+                        <button type="button" class="slider-btn" id="nextNewsBtn" aria-label="Keyingi yangilik">
+                            <i data-lucide="chevron-right"></i>
+                        </button>
+                    </div>
+                </div>
+
+                <div class="news-slider-viewport reveal">
+                    <div class="news-track" id="newsTrack">
+                        <!-- Yangilik kartochkalari JS orqali render qilinadi -->
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 10. MANZIL VA ALOQA -->
+        <section class="section contact-section" id="aloqa">
+            <div class="container">
+                <div class="section-header text-center reveal">
+                    <span class="section-subtitle">Biz bilan bog‘laning</span>
+                    <h2 class="section-title">Manzil va aloqa ma’lumotlari</h2>
+                    <p class="section-desc">Savollaringiz bormi? Biz har doim yordam berishga tayyormiz. <span class="inline-demo-note">(Aloqa ma’lumotlari namuna sifatida berilgan)</span></p>
+                </div>
+
+                <div class="contact-grid reveal">
+                    <div class="contact-cards">
+                        <div class="contact-card">
+                            <div class="contact-icon"><i data-lucide="map-pin"></i></div>
+                            <div>
+                                <h3>Manzilimiz <span class="badge-mini">Demo</span></h3>
+                                <p>O‘zbekiston, Andijon shahri, Markaziy ko‘cha, 100-uy (Namuna manzil)</p>
+                            </div>
+                        </div>
+
+                        <div class="contact-card">
+                            <div class="contact-icon green"><i data-lucide="phone-call"></i></div>
+                            <div>
+                                <h3>Aloqa markazi <span class="badge-mini">Demo</span></h3>
+                                <p><a href="tel:+998000000000">+998 (00) 000-00-00 (Namuna raqam)</a></p>
+                                <p><a href="tel:+998001112233">+998 (00) 111-22-33 (Namuna raqam)</a></p>
+                            </div>
+                        </div>
+
+                        <div class="contact-card">
+                            <div class="contact-icon"><i data-lucide="mail"></i></div>
+                            <div>
+                                <h3>Elektron pochta <span class="badge-mini">Demo</span></h3>
+                                <p><a href="mailto:info@andijonmedical-demo.uz">info@andijonmedical-demo.uz (Namuna)</a></p>
+                            </div>
+                        </div>
+
+                        <div class="contact-card">
+                            <div class="contact-icon green"><i data-lucide="clock"></i></div>
+                            <div>
+                                <h3>Ish vaqti <span class="badge-mini">Demo</span></h3>
+                                <p>Dushanba – Shanba: 08:00 – 20:00</p>
+                                <p>Yakshanba: 09:00 – 16:00 (Navbatchi shifokorlar)</p>
+                            </div>
+                        </div>
+
+                        <div class="social-box">
+                            <span>Ijtimoiy tarmoqlarimiz (Demo havolalar):</span>
+                            <div class="social-links">
+                                <a href="#aloqa" class="social-link demo-social-trigger" data-network="Telegram" aria-label="Telegram"><i data-lucide="send"></i></a>
+                                <a href="#aloqa" class="social-link demo-social-trigger" data-network="Instagram" aria-label="Instagram"><i data-lucide="instagram"></i></a>
+                                <a href="#aloqa" class="social-link demo-social-trigger" data-network="Facebook" aria-label="Facebook"><i data-lucide="facebook"></i></a>
+                                <a href="#aloqa" class="social-link demo-social-trigger" data-network="YouTube" aria-label="YouTube"><i data-lucide="youtube"></i></a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="map-container">
+                        <div class="map-header">
+                            <span><i data-lucide="navigation"></i> Andijon shahri xaritasi (Demo ko‘rinish)</span>
+                            <button type="button" class="btn btn-sm btn-outline open-booking-btn">Qabulga yozilish</button>
+                        </div>
+                        <iframe 
+                            title="Andijon shahri xaritasi"
+                            src="https://www.openstreetmap.org/export/embed.html?bbox=72.3100%2C40.7650%2C72.3750%2C40.8000&amp;layer=mapnik&amp;marker=40.7821%2C72.3442" 
+                            loading="lazy"
+                            referrerpolicy="no-referrer-when-downgrade">
+                        </iframe>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- 11. FOOTER -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <a href="#bosh-sahifa" class="logo footer-logo">
+                        <div class="logo-icon">
+                            <svg viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <rect width="36" height="36" rx="10" fill="#0284C7"/>
+                                <path d="M18 9V27M9 18H27" stroke="white" stroke-width="3.5" stroke-linecap="round"/>
+                                <circle cx="25.5" cy="10.5" r="3" fill="#10B981"/>
+                            </svg>
+                        </div>
+                        <div class="logo-text">
+                            <span class="logo-title">ANDIJON</span>
+                            <span class="logo-subtitle">MEDICAL CENTER</span>
+                        </div>
+                    </a>
+                    <p class="footer-desc">
+                        Zamonaviy tibbiy texnologiyalar va yuqori malakali mutaxassislar yordamida aholi salomatligini muhofaza qilishga ixtisoslashgan klinika.
+                    </p>
+                    <p class="footer-demo-disclaimer">
+                        * Ushbu loyiha o‘quv va taqdimot (demo) maqsadida yaratilgan. Barcha ma’lumotlar namuna sifatida keltirilgan.
+                    </p>
+                </div>
+
+                <div class="footer-col">
+                    <h4>Navigatsiya</h4>
+                    <ul>
+                        <li><a href="#bosh-sahifa">Bosh sahifa</a></li>
+                        <li><a href="#biz-haqimizda">Biz haqimizda</a></li>
+                        <li><a href="#xizmatlar">Tibbiy xizmatlar</a></li>
+                        <li><a href="#shifokorlar">Shifokorlar</a></li>
+                        <li><a href="#yangiliklar">Yangiliklar</a></li>
+                        <li><a href="#aloqa">Bog‘lanish</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-col">
+                    <h4>Asosiy xizmatlar</h4>
+                    <ul>
+                        <li><a href="#xizmatlar" data-service-jump="Kardiologiya">Kardiologiya</a></li>
+                        <li><a href="#xizmatlar" data-service-jump="Nevrologiya">Nevrologiya</a></li>
+                        <li><a href="#xizmatlar" data-service-jump="Pediatriya">Pediatriya</a></li>
+                        <li><a href="#xizmatlar" data-service-jump="Stomatologiya">Stomatologiya</a></li>
+                        <li><a href="#xizmatlar" data-service-jump="UZI diagnostikasi">UZI diagnostikasi</a></li>
+                        <li><a href="#xizmatlar" data-service-jump="Laboratoriya">Laboratoriya</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-col">
+                    <h4>Aloqa (Demo)</h4>
+                    <ul class="footer-contact-list">
+                        <li><i data-lucide="map-pin"></i> Andijon shahri, Markaziy ko‘cha, 100 (Demo)</li>
+                        <li><i data-lucide="phone"></i> +998 (00) 000-00-00 (Demo)</li>
+                        <li><i data-lucide="mail"></i> info@andijonmedical-demo.uz</li>
+                        <li><i data-lucide="clock"></i> Du - Sha: 08:00 - 20:00</li>
+                    </ul>
+                    <div class="social-links footer-socials">
+                        <a href="#aloqa" class="social-link demo-social-trigger" data-network="Telegram" aria-label="Telegram"><i data-lucide="send"></i></a>
+                        <a href="#aloqa" class="social-link demo-social-trigger" data-network="Instagram" aria-label="Instagram"><i data-lucide="instagram"></i></a>
+                        <a href="#aloqa" class="social-link demo-social-trigger" data-network="Facebook" aria-label="Facebook"><i data-lucide="facebook"></i></a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; <span id="currentYear">2026</span> ANDIJON MEDICAL CENTER. Barcha huquqlar himoyalangan. (Demo loyiha)</p>
+                <button type="button" class="btn-footer-book open-booking-btn">Onlayn qabulga yozilish &rarr;</button>
+            </div>
+        </div>
+    </footer>
+
+    <!-- YUQORIGA QAYTISH TUGMASI -->
+    <button type="button" class="scroll-top-btn" id="scrollTopBtn" aria-label="Yuqoriga qaytish" title="Yuqoriga qaytish">
+        <i data-lucide="arrow-up"></i>
+    </button>
+
+    <!-- MODAL 1: QABULGA YOZILISH MODALI -->
+    <div class="modal-overlay" id="bookingModal" role="dialog" aria-modal="true" aria-labelledby="bookingModalTitle" hidden>
+        <div class="modal-dialog">
+            <div class="modal-header">
+                <div>
+                    <span class="badge badge-demo">Demo rejim</span>
+                    <h3 id="bookingModalTitle">Tezkor qabulga yozilish</h3>
+                </div>
+                <button type="button" class="modal-close" data-close-modal="bookingModal" aria-label="Yopish">&times;</button>
+            </div>
+            <div class="modal-body">
+                <form id="modalAppointmentForm" novalidate>
+                    <div class="form-group">
+                        <label for="modalPatientName">Bemorning ism-familiyasi <span class="required">*</span></label>
+                        <input type="text" id="modalPatientName" placeholder="Ism va familiyangizni kiriting" required>
+                        <span class="error-msg" id="modalPatientNameError"></span>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="modalPatientPhone">Telefon raqami <span class="required">*</span></label>
+                        <input type="tel" id="modalPatientPhone" placeholder="+998 (90) 123-45-67" maxlength="19" required>
+                        <span class="error-msg" id="modalPatientPhoneError"></span>
+                    </div>
+
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="modalSpecialtySelect">Mutaxassislik <span class="required">*</span></label>
+                            <select id="modalSpecialtySelect" required>
+                                <option value="">Tanlang...</option>
+                                <option value="Kardiologiya">Kardiologiya</option>
+                                <option value="Nevrologiya">Nevrologiya</option>
+                                <option value="Pediatriya">Pediatriya</option>
+                                <option value="Stomatologiya">Stomatologiya</option>
+                                <option value="Jarrohlik">Jarrohlik</option>
+                                <option value="Oftalmologiya">Oftalmologiya</option>
+                                <option value="Ginekologiya">Ginekologiya</option>
+                                <option value="Laboratoriya">Laboratoriya</option>
+                                <option value="UZI diagnostikasi">UZI diagnostikasi</option>
+                                <option value="Terapiya">Terapiya</option>
+                            </select>
+                            <span class="error-msg" id="modalSpecialtySelectError"></span>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="modalDoctorSelect">Shifokor <span class="required">*</span></label>
+                            <select id="modalDoctorSelect" required>
+                                <option value="">Shifokorni tanlang...</option>
+                            </select>
+                            <span class="error-msg" id="modalDoctorSelectError"></span>
+                        </div>
+                    </div>
+
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="modalDate">Qabul sanasi <span class="required">*</span></label>
+                            <input type="date" id="modalDate" required>
+                            <span class="error-msg" id="modalDateError"></span>
+                        </div>
+                        <div class="form-group">
+                            <label for="modalTime">Qabul vaqti <span class="required">*</span></label>
+                            <select id="modalTime" required>
+                                <option value="">Vaqtni tanlang...</option>
+                                <option value="09:00">09:00</option>
+                                <option value="10:30">10:30</option>
+                                <option value="12:00">12:00</option>
+                                <option value="14:00">14:00</option>
+                                <option value="15:30">15:30</option>
+                                <option value="17:00">17:00</option>
+                            </select>
+                            <span class="error-msg" id="modalTimeError"></span>
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="modalNotes">Qo‘shimcha izoh</label>
+                        <textarea id="modalNotes" rows="2" placeholder="Qisqacha izoh..."></textarea>
+                    </div>
+
+                    <p class="modal-demo-note">
+                        <i data-lucide="info"></i> Eslatma: Ariza demo tarzda LocalStorage'da saqlanadi, haqiqiy kasalxonaga yuborilmaydi.
+                    </p>
+
+                    <button type="submit" class="btn btn-primary btn-block">Tasdiqlash va yuborish</button>
+                </form>
+            </div>
+        </div>
+    </div>
+
+    <!-- MODAL 2: MUVAFFAQIYATLI YUBORILDI MODALI -->
+    <div class="modal-overlay" id="successModal" role="dialog" aria-modal="true" aria-labelledby="successModalTitle" hidden>
+        <div class="modal-dialog modal-sm text-center">
+            <div class="success-icon-circle">
+                <i data-lucide="check-circle-2"></i>
+            </div>
+            <h3 id="successModalTitle">Arizangiz muvaffaqiyatli qabul qilindi!</h3>
+            <p class="success-subtitle">Ma’lumotlaringiz demo rejimda brauzer xotirasiga saqlandi.</p>
+            <div class="receipt-card" id="appointmentReceipt">
+                <!-- JavaScript orqali to'ldiriladi -->
+            </div>
+            <div class="demo-warning-pill">
+                Diqqat: Bu namuna (demo) ariza bo‘lib, haqiqiy kasalxonaga yuborilmadi.
+            </div>
+            <button type="button" class="btn btn-primary btn-block" data-close-modal="successModal">Tushunarli, yopish</button>
+        </div>
+    </div>
+
+    <!-- MODAL 3: XIZMAT / YANGILIK BATAFSIL MODALI -->
+    <div class="modal-overlay" id="detailModal" role="dialog" aria-modal="true" aria-labelledby="detailModalTitle" hidden>
+        <div class="modal-dialog">
+            <div class="modal-header">
+                <h3 id="detailModalTitle">Batafsil ma’lumot</h3>
+                <button type="button" class="modal-close" data-close-modal="detailModal" aria-label="Yopish">&times;</button>
+            </div>
+            <div class="modal-body" id="detailModalBody">
+                <!-- JavaScript orqali to'ldiriladi -->
+            </div>
+        </div>
+    </div>
+
+    <!-- TOAST XABARNOMA -->
+    <div class="toast" id="toastNotification" role="status" aria-live="polite"></div>
+
+    <script src="script.js"></script>
+</body>
+</html>
